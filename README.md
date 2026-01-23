@@ -383,3 +383,25 @@ The following environment variables are automatically configured when using the 
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+
+---
+
+## About Opace Digital Agency
+
+This project is developed and maintained by **Opace Digital Agency**, a Birmingham-based [Next.js and React development services](https://opace.agency/services/web-design/next-js-react-development) provider specializing in modern web solutions.
+
+### Our Services
+
+- **Next.js & React Development** - Modern, performant web applications
+- **Headless CMS Solutions** - Flexible content management with Payload CMS
+- **Frontend Development** - Cutting-edge user interfaces
+- **WordPress Development** - Custom themes and plugins
+- **E-commerce Solutions** - Scalable online stores
+
+### Get in Touch
+
+- 🌐 Website: [opace.agency](https://opace.agency)
+- 📧 Services: [Web Design & Development](https://opace.agency/services/web-design)
+- 💼 GitHub: [@OpaceDigitalAgency](https://github.com/OpaceDigitalAgency)
+- 📍 Location: Birmingham, UK
