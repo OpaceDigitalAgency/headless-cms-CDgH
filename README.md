@@ -1,12 +1,16 @@
 # Payload CMS + Jamstack Platform
 
+> **Current repository:** This is an earlier development line. For the latest Opace Payload CMS and Jamstack platform, use [OpaceDigitalAgency/headless-cms](https://github.com/OpaceDigitalAgency/headless-cms).
+>
+> **Opace open-source portfolio:** [Browse Opace headless CMS, web platforms, WordPress plugins and Agent Skills](https://github.com/OpaceDigitalAgency/OpaceDigitalAgency)
+
 **A super-powered, WordPress-like CMS with a decoupled Jamstack frontend.**
 
 This platform provides a powerful, flexible, and developer-friendly CMS experience with a modern, fast, and scalable frontend. It combines the best of a traditional CMS with the performance and security of the Jamstack.
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/payload-jamstack?referralCode=payload)
 
-> **⚠️ Note**: The one-click deploy button requires the Railway template to be published first. See [RAILWAY_TEMPLATE_SETUP.md](RAILWAY_TEMPLATE_SETUP.md) for instructions on creating and publishing the template. For manual deployment, see [DEPLOY_TO_RAILWAY.md](DEPLOY_TO_RAILWAY.md).
+> **⚠️ Note**: The one-click deploy button requires the Railway template to be published first. See [Railway template setup](railway%20deploy%20docs/Original%20instructions/RAILWAY_TEMPLATE_SETUP.md) for instructions on creating and publishing the template. For manual deployment, see [Deploy to Railway](railway%20deploy%20docs/Original%20instructions/DEPLOY_TO_RAILWAY.md).
 
 ---
 
@@ -62,7 +66,7 @@ This repo is a productised platform on top of Payload CMS, not a vanilla clone:
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/payload-jamstack?referralCode=payload)
 
-> **Note**: Template must be published first. See [RAILWAY_TEMPLATE_SETUP.md](RAILWAY_TEMPLATE_SETUP.md) for setup instructions.
+> **Note**: Template must be published first. See [Railway template setup](railway%20deploy%20docs/Original%20instructions/RAILWAY_TEMPLATE_SETUP.md) for setup instructions.
 
 ### Local Development
 
@@ -88,7 +92,7 @@ This will:
 2. Fill in your credentials
 3. Start using the CMS!
 
-**See [QUICK_START.md](QUICK_START.md) for detailed setup instructions.**
+**See [the quick-start guide](docs/QUICK_START.md) for detailed setup instructions.**
 
 ### Astro Frontend (SSG via REST API)
 
@@ -340,15 +344,15 @@ Once the Railway template is published, users can deploy with a single click:
 
 ### Manual Deployment
 
-For detailed manual deployment instructions, see [DEPLOY_TO_RAILWAY.md](DEPLOY_TO_RAILWAY.md).
+For detailed manual deployment instructions, see [Deploy to Railway](railway%20deploy%20docs/Original%20instructions/DEPLOY_TO_RAILWAY.md).
 
 ### Publishing Your Own Template
 
 To create your own Railway template for one-click deployment:
 
-1. Deploy the project manually first (see [DEPLOY_TO_RAILWAY.md](DEPLOY_TO_RAILWAY.md))
+1. Deploy the project manually first (see [Deploy to Railway](railway%20deploy%20docs/Original%20instructions/DEPLOY_TO_RAILWAY.md))
 2. Verify everything works correctly
-3. Follow the template creation guide in [RAILWAY_TEMPLATE_SETUP.md](RAILWAY_TEMPLATE_SETUP.md)
+3. Follow the [Railway template setup guide](railway%20deploy%20docs/Original%20instructions/RAILWAY_TEMPLATE_SETUP.md)
 4. Publish the template through Railway dashboard
 5. Update the deploy button URL in this README
 
